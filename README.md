@@ -1,6 +1,6 @@
-# 🚌 UTS Pemrograman Berbasis Objek — SmartRide
+# UTS Pemrograman Berbasis Objek — SmartRide
 
-## 🧑‍💻 Nama & NPM
+## Nama & NPM
 **Nama:** Arfa Aghizka Simbala
 **NPM:** 07352311178
 
